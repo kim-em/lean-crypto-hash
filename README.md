@@ -206,6 +206,10 @@ and CI rejects a rolling tag whose name differs from the pinned Lean version.
 API changes may accompany a toolchain roll and are documented in the repository. Consumers that
 need stability should pin a commit or matching `v4.x.y` tag.
 
+Only stable Lean releases are tracked (no release candidates), with one rolling tag per release
+the library was built and tested on. The toolchain is kept current by an AI agent, see
+[kim-em/toolchain-bumps](https://github.com/kim-em/toolchain-bumps).
+
 ## License
 
 Apache License 2.0. See [`LICENSE`](LICENSE).

@@ -269,6 +269,7 @@ theorem updateBufferedFast_eq (blockSize : Nat) (blockSize_pos : 0 < blockSize)
   induction remaining : input.size - offset using Nat.strongRecOn generalizing offset state buffer with
   | ind remaining ih =>
     rw [updateBufferedFrom]
+    dsimp only
     split <;> rename_i hfull
     · let needed := blockSize - buffer.size
       let piece := input.extract offset (offset + needed)
